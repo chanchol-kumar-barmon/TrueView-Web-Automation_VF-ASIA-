@@ -1,0 +1,174 @@
+{
+  "excel_path": "D:\\Chanchol Roy\\Goal Follow Up Data-2020 TO 2025\\For Web Input.xlsx",
+  "sheet_name": "Table13",
+  "quantity_tolerance": 50,
+  "static_column_map": {
+    "Has Defect": 2,
+    "Supplier Entity Group": 4,
+    "Vendor COO": 5,
+    "Product Line": 6,
+    "Material PO #": 7,
+    "Web Code #": 8,
+    "Material Description": 9,
+    "Material Color": 10,
+    "Supplier Article #": 11,
+    "Shipped Date": 12,
+    "Size": 13,
+    "Shipped Quantity": 14,
+    "Material UOM": 15,
+    "Material Category": 16,
+    "Material Type Trims": 17,
+    "Issue 1 Impacted Qty T1": 18,
+    "Issue 1 Defect Reason": 20,
+    "Issue 1 Comments": 22,
+    "FG Master PO": 39,
+    "FG Style Color": 40,
+    "FG Original CRD": 41,
+    "Arrival Date": 43,
+    "Inspection Date": 44
+  },
+  "defect_reason_priority_list": [
+    {
+      "reason": "Color Variation",
+      "keywords": ["SHADING", "CSV", "SSV", "END TO END"],
+      "exclusions": ["RANGE 4/5", "RANGE 5", "RANGE-4/5", "RANGE-5"]
+    },
+    {
+      "reason": "Crease Mark/Fold Mark",
+      "keywords": ["CREASE MARK", "FOLD MARK"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Coating problem/Water leakage",
+      "keywords": ["COATING"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Contamination",
+      "keywords": ["YARN CONTAMINATION"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Print Displacement/Blur Print",
+      "keywords": ["PRINT MISSING"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Dirt Mark/Oil Stain/Stain/Impurity",
+      "keywords": ["SPOT", "DIRT MARK"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Foreign Yarn",
+      "keywords": ["FLY YARN", "FOREIGN YARN"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Hand Feel",
+      "keywords": ["HAND FEEL", "HAND FEEL HARD"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Holes/Damage",
+      "keywords": ["HOLE"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Watermark",
+      "keywords": ["WET MARK", "WATER MARK"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Pilling/Fuzzy",
+      "keywords": ["PILLING"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Product incorrect",
+      "keywords": ["WRONG FABRIC"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Snag/Missing Yarn",
+      "keywords": ["MISSING YARN"],
+      "exclusions": ["DEFECT RANGE HIGH"]
+    },
+    {
+      "reason": "Shortage",
+      "keywords": ["SHORT"]
+    }
+  ],
+  "fabric_code_alias_map": {
+    "CODE_GROUP_1": ["1001", "107952/ 1001", "107952 / 1001", "107952 /1001"],
+    "CODE_GROUP_2": ["3394", "3394/ 108297", "3394BD", "3394 /108297", "3394/108297"],
+    "CODE_GROUP_3": ["8021", "108060", "108060/ 8021", "8021/ 108060", "8021/108060", "108060 /8021"],
+    "CODE_GROUP_4": ["8033", "108065", "108065/ 8033", "8033/ 108065", "8033 / 108065", "108065 /8033"],
+    "CODE_GROUP_5": ["11061", "28674F"],
+    "CODE_GROUP_6": ["108026", "28854A"],
+    "CODE_GROUP_7": ["108056", "108056 / 805", "805", "108056/ 805", "805/ 108056", "28872A"],
+    "CODE_GROUP_8": ["108063", "802CN/ 108063", "802CN", "108063/ 802CN", "28932A"],
+    "CODE_GROUP_9": ["108080", "8101/ 108080", "8101", "108080/ 8101", "28955A"],
+    "CODE_GROUP_10": ["108105"],
+    "CODE_GROUP_11": ["108127", "28956A"],
+    "CODE_GROUP_12": ["108131", "28957B"],
+    "CODE_GROUP_13": ["108157", "29000A"],
+    "CODE_GROUP_14": ["117193 / FL012", "FL012/ 117193","FL012", "117193"],
+    "CODE_GROUP_15": ["117186 / L18", "117186 /L41", "L41", "117186 /L41", "L41/ 117186", "117186", "L41/ 117186", "L41 / 117186", "L41 /117186", "L18"],
+    "CODE_GROUP_16": ["A"],
+    "CODE_GROUP_17": ["B"],
+    "CODE_GROUP_18": ["179193 /L012", "L012", "179193"],
+    "CODE_GROUP_19": ["3225 / 108233", "103223", "108233", "3225/ 108233", "3225 /108233", "3225", "3225/108233"],
+    "CODE_GROUP_20": ["C"],
+    "CODE_GROUP_21": ["3298CN/ 108273", "3298CN", "108273"],
+    "CODE_GROUP_22": ["3367CN/108290", "3367CN", "3367CN-108290 /3367", "3367", "108290"],
+    "CODE_GROUP_23": ["D"],
+    "CODE_GROUP_24": ["3375/ 108293", "3375", "108293", "3375/108293"],
+    "CODE_GROUP_25": ["3394 / 108297", "108297", "3394", "3394 /108297", "3394/ 108297", "3394/108297"]
+  },
+  "color_alias_map": {
+    "RED_GROUP": ["RED", "TIBETAN RED CHARCOAL", "BIKING RED/ CASTLEROCK PLAID", "BIKING RED_CHECK", "BIKNG RED"],
+    "GREEN_GROUP": ["GREEN", "GREEN URBAN", "GREEN URBAN G1S 19-5004 TCX NAPA", "GR0/GREEN BUFFALO CHECK 16901", "IVY 19-0512TCX", "IVY GREEN", "IVY GREEN 19-0512 TCX", "IVY GREEN BLACK BLK TWO TONE TWILL", "0GC/FOREST NIGHT 19-0414 TCX", "HUNTER GREEN CAMO", "HUNTER GREEN CAMO 8555", "IVY  GREEN BLACK BLK TWO TONE TWILL", "IVY GREEN BLACK", "JAVA 19-1016 TCX"],
+    "BLUE_GROUP": ["BLUE", "TRUE BLUE", "BLUE WATER", "B3B ROYAL BLUE 19-3955TCX BU2173", "DRESS BLUE", "DRESS BLUES", "DRESS BLUES - LKZ", "DRESS BLUES 123-22-09", "176", "DRESS  BLUES 123-22-09", "DRESS BLUES-LKZ", "176 BLUE MARINE", "176 BLUE MARINE 19-3924TCX NA3065", "NIGHT SKY 19-3924 TCX", "L18-NIGHT SKY", "NIGHT SKY 19- 3924 TCX", "BLUE MARINE 176 19-3924 TCX NAPA", "BLUE MARINE 176 (19-3924 TCX)", "BLUE MARINE 176", "176 BLUE MARINE 19- 3924 TCX", "BLUE MARINE", "NIGHT SKY", "L18 NIGHT SKY", "L18 NIGHT SKY 19 3924 TCX"],
+    "YELLOW_GROUP": ["YELLOW", "H64 PUSSYLLOW 15-6304TCX GR2180", "PUSSYWILLOW GRAY H64 15-6304 TCX NAPA", "PUSSY WILLOW", "PUSSY WILLOW GREY", "PUSSYWILLOW GRAY", "GR2180 H64 PUSSYWILLOW 15-6304 TCX", "H64 PUSSYWILLOW GRAY", "PUSSYWI IIOW GRAY", "H64 PUSSYWILLOW GREY-15-6304 TCX"],
+    "ORANGE_GROUP": ["ORANGE"],
+    "PURPLE_GROUP": ["PURPLE"],
+    "PINK_GROUP": ["PINK"],
+    "BROWN_GROUP": ["BROWN", "0BD/DK BD BROWN DUCK", "BD", "BD/BROWN DUCK", "0TB/DK TB TIMBER BROWN", "DB-BROWN DUCK", "DB BROWN DUCK", "BROWN DUCK", "DK BD BROWN DUCK", "DK BD DARK BROWN", "TB TIMBER BROWN", "TIMBER BROWN", "DK TB TIMBER BROWN", "BD BROWN DUCK"],
+    "GREY_GROUP": ["GREY", "ASPHALT GREY", "H98 DARK GREY", "DARK GREY", "DARK GREY 19-3907", "H98 DARK GREY/ FORGED IRON", "H98 DARK GREY/FORGEDIRON", "H98 DARK GREY 19-3907 /06TCX", "DARK GRAY SOLID H98 19-3907 TCX NAPA", "GREY OLIVE EMW", "GREY OLIVE -EMW", "GREY OLIVE 071-65-06", "GRAY OLIVE", "GRAY OLIVE 071-65-06", "GRANITE GREY", "GRANITE  GREY", "VANADIS GREY", "L41-GRANITE GRAY MELANGE", "BL8/GREY BUFFALO 16903", "GREY BUFFALO", "BL8", "BL8/GREY BUFFALO", "BL8/ GREY BUFFALO", "BL8_GREY BUFFALO", "DECEMBER SKY DARK GRAY"],
+    "WHITE_GROUP": ["WHITE", "WHITE CAP GRAY", "WHITECAP GRAY 12-0304TCX","F90", "F90 WHITECAP GRAY 12-0304TCX", "F90 WHITECAP GRAY 12-0304TCX 米灰"],
+    "BLACK_GROUP": ["BLACK", "BALCK", "001 BLACK", "BLACK - 001", "BLACK 001", "BLACK - BLK", "BLACK  005-19-00", "CLASSIC BLACK", "BLACK COLORO", "BLACK-OATMEAL HEATHER", "BLACK OATMEAL HEATHER", "BLACK-BLK", "BLACK 005-19-00", "BLACK005-19-00", "BLACK/001", "BLACK-001", "CN1 VINTAGE BLACK", "VINTAGE BLACK", "VINTAGE BLACK - CN1", "VINTAGE BLACK 19-1100 TCX", "VINTAGE BLACK/CN1", "TNF  BLACK", "KBK", "BKX", "DK BK BLACK (#172)", "DK BK BLACK", "DK KBK KNIT BLACK", "BLK-DK-KBK KNIT BLACK", "CHARCOAL BLACK", "BLK", "BLK/ DK BK BLACK", "BLK/DK BKX BLACK", "BLK: DICKIES DK BKX BLACK", "BLK/DK BKX BLACK 黑色", "041", "041_BLACK", "041 BLACK", "941 BLACK BEAUTY", "941_BLACK BEAUTY", "JET BLACK", "BLACK BEAUTY", "BLACK BEAUTY 941 (19-3911 TCX)", "941 BLACK BEAUTY 19-3911TCX", "TNF BLACK-TNF BLACK", "BLACK BEAUTY 941", "BLACK BEAUTY 941 19-3911 TCX NAPA", "941 BLACK BEAUTY 19-3911TCX BL3167", "941 BLACK BEAUTY 19-3911 TCX", "BLACK BEAUTY 19-3911 TCX", "TNF BLACK (D BLACK CINCO RPET/ BLACK SILICON)", "TNF BLACK", "TNF BLACK- TNF BLACK HEATHER", "TNF BLACK(D BLACK)", "TNF BLACK (D BLACK CINCO RS/ BLACK SILICON)", "TNF BLACK(SOLUTION DYED BLACK)", "BK", "BK BLACK", "BKX BLACK", "KHAKI TIMBER BLACK"],
+    "NAVY_GROUP": ["NAVY", "MIDNIGHT NAVY119-4110TCX", "SUMMIT NAVY-SUMMIT NAVY", "SUMMIT NAVY", "SUMIT NAVY", "DK DN DARK NAVY", "NAVYSTRIPE- D3A", "NAVY STRIPE - D3A", "NAVY STRIPE D3A", "NAVY STRIPE", "AGED BRICK NAVY HEATHERE d STRIPE 22712"],
+    "OLIVE_GROUP": ["OLIVE", "DARK OLIVE G3A", "DARK OLIVE G3A PANTONE 19-0516 TCX NAPA", "DARKOLIVE", "DARK OLIVE19-0516TCX", "OLIVE BROWN", "OLIVE BROWN 037-43-11", "OLIVER BROWN-"],
+    "ANDORRA_GROUP": ["ANDORRA", "L16-ANDORRA", "L16 ANDORRA", "L16_ANDORRA", "ANDORRA (19-1327 TCX)", "L16 ANDORRA 19-1327TCX"],
+    "KHAKI_GROUP": ["KHAKI BUFFALO CHECK", "DK KH KHAKI", "KHK/KHAKI BUFFALO CHECK 16900", "KH- KHAKI"],
+    "OTHER_GROUP_AOP": ["AOP", "AOP JACQUARD"],
+    "OTHER_GROUP_SEASPRAY": ["L19- SEA SPRAY"]
+  },
+  "buyer_links": {
+    "TIMBERLAND": [
+        "https://autoform.lineverge.com/index.html?hash=e88b9ff1d4defee100a7320ba5b87d4beccb6225ca93e8f8e8e3b7b3",
+        "https://autoform.lineverge.com/index.html?hash=ca0f915b4dc79a3f12bb863744041c8bd063213093eb576810f93e22",
+        "https://autoform.lineverge.com/index.html?hash=c2f40ed18a2cf724eb54e8e1b38613352045e428eb6b5b8300ae95bc"
+    ],
+    "VANS": [
+        "https://autoform.lineverge.com/index.html?hash=19d55a0e762fa443049ec14c7d0582090692b0edd3cbdd0e3a88bf4f",
+        "https://autoform.lineverge.com/index.html?hash=26ed906a718b4e43802e080035aef1cdc2feb5251bf8ffcdbaf61de8",
+        "https://autoform.lineverge.com/index.html?hash=639de6c3b196ed3a069cfa15b0d80b33480f16bd14fb31cdd7fb99db"
+    ],
+    "NAPAPIJRI": [
+        "https://autoform.lineverge.com/index.html?hash=df5d6c570e260b7c174fed30d2be57dc69a7286b0524fe984e0bd384",
+        "https://autoform.lineverge.com/index.html?hash=490102972dac1eb6731a0caae83c6b1cd8f2d2634e3ca88f06ec1297",
+        "https://autoform.lineverge.com/index.html?hash=6ea8e2aa927e82d3e1dfec8aa6c459842bf7d164eb3d277b6e3cabb7"
+    ],
+    "DICKIES": [
+        "https://autoform.lineverge.com/index.html?hash=b57a48f1bfd3949e2d4dff8ea2cf0d56308e91a1d852587a9d82eb62",
+        "https://autoform.lineverge.com/index.html?hash=5635024f141fd2103457d100d5ed088f09ed42cff923f114b3da20c6",
+        "https://autoform.lineverge.com/index.html?hash=f967cb2d444982ce8c7e9635ed9a2809754b6a1964377fc0553656fc"
+    ],
+    "TNF": [
+        "https://autoform.lineverge.com/index.html?hash=71a7af4d945559b724d1348e4ce3d8b11f11d5affa5baa9443253c60",
+        "https://autoform.lineverge.com/index.html?hash=d23ecb7cfa0faec7b0e588f12832516d24220e249d1a9bfad48ab699",
+        "https://autoform.lineverge.com/index.html?hash=d3fb8f3864829b83746b471b38b16c77935651fffa50b554df056a50"
+    ]
+  }
+}
